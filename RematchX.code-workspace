@@ -1,0 +1,56 @@
+{
+    "folders": [
+        {
+            "path": "."
+        }
+    ],
+    "settings": {
+        "omnisharp.defaultLaunchSolution": "RematchX-master.sln",
+        "omnisharp.projectLoadTimeout": 120,
+        "omnisharp.enableEditorConfigSupport": true,
+        "omnisharp.enableImportCompletion": true,
+        "omnisharp.enableRoslynAnalyzers": true,
+        "omnisharp.useModernNet": true,
+        "dotnet.completion.showCompletionItemsFromUnimportedNamespaces": true,
+        "csharp.semanticHighlighting.enabled": true,
+        "csharp.format.enable": true,
+        "files.exclude": {
+            "**/.git": true,
+            "**/.svn": true,
+            "**/.hg": true,
+            "**/CVS": true,
+            "**/.DS_Store": true,
+            "**/Thumbs.db": true,
+            "**/*.meta": true,
+            "**/Library": true,
+            "**/Temp": true,
+            "**/Logs": true,
+            "**/obj": true,
+            "**/bin": true
+        },
+        "files.associations": {
+            "*.cs": "csharp",
+            "*.shader": "hlsl",
+            "*.compute": "hlsl",
+            "*.cginc": "hlsl",
+            "*.hlsl": "hlsl"
+        },
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+            "source.fixAll": "explicit",
+            "source.organizeImports": "explicit"
+        },
+        "dotnet.defaultSolution": "RematchX-master.sln"
+    },
+    "extensions": {
+        "recommendations": [
+            "ms-dotnettools.csharp",
+            "ms-dotnettools.csdevkit",
+            "ms-dotnettools.vscode-dotnet-runtime",
+            "ms-vscode.vscode-json",
+            "formulahendry.code-runner",
+            "jchannon.csharpextensions",
+            "kreativ-software.csharpextensions"
+        ]
+    }
+}

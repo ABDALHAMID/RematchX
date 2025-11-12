@@ -1,0 +1,85 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-hamza" at "2025-11-01T13:10:40.0445239Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 13124, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.0+aa6cfba
+  Session Id:              f030fa63b9ee48ddad11533384d54c4f
+  Correlation Id:          3b7ee0d2e1976d1c9b9eab4ce856e52d
+  External correlation Id: 1561260425837881041
+  Machine Id:              yoyL8JfONGUJYxndQXfTtRp3BuM=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-hamza" (connect: 0.00s, validation: 0.02s, handshake: 0.05s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-hamza-notifications" at "2025-11-01T13:10:40.1145157Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully updated license
+Built from '2022.3/staging' branch; Version is '2022.3.62f1 (4af31df58517) revision 4911901'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'fr' Physical Memory: 16270 MB
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Serial number assigned to: "11270622286683-UnityPersXXXX"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 0
+[Licensing::Client] Successfully resolved entitlement details
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2022.3.62f1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+.
+-buildTarget
+StandaloneWindows64
+-logFile
+compile_log.txt
+Successfully changed project path to: C:/Users/hamza/Downloads/new token/rematchx-hts/RematchX-master
+C:/Users/hamza/Downloads/new token/rematchx-hts/RematchX-master
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [23440]  Target information:
+
+Player connection [23440]  * "[IP] 169.254.114.169 [Port] 55504 [Flags] 2 [Guid] 3120278348 [EditorId] 3120278348 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-2REBBJD) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [23440]  * "[IP] 192.168.8.116 [Port] 55504 [Flags] 2 [Guid] 3120278348 [EditorId] 3120278348 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-2REBBJD) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [23440] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [23440] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[PhysX] Initialized MultithreadedTaskDispatcher with 4 workers.
+[Package Manager] UpmClient::Connect -- Connected to IPC stream "Upm-6496" after 1.2 seconds.
+Source asset database is recreated because source asset version has changed
+ArtifactDBVersion changed from '0x01f5f63b' to '0x5ce21767'
+[Package Manager] Done resolving packages in 252.88 seconds
+[Licensing::Client] Successfully resolved entitlement details
+An error occurred while resolving packages:
+  Project has invalid dependencies:
+    com.unity.modules.accessibility: Package [com.unity.modules.accessibility@1.0.0] cannot be found
+    com.unity.multiplayer.center: Package [com.unity.multiplayer.center@1.0.0] cannot be found
+    com.unity.test-framework: Package [com.unity.test-framework@1.6.0] cannot be found
+Exiting without the bug reporter. Application will terminate with return code 1

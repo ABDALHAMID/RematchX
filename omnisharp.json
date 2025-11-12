@@ -1,0 +1,30 @@
+{
+    "solution": "RematchX-master.sln",
+    "enableEditorConfigSupport": true,
+    "enableImportCompletion": true,
+    "enableRoslynAnalyzers": true,
+    "organizeImportsOnFormat": true,
+    "enableDecompilationSupport": true,
+    "enableAnalyzersSupport": true,
+    "msbuild": {
+        "enabled": true,
+        "enablePackageAutoRestore": true,
+        "loadProjectsOnDemand": false
+    },
+    "script": {
+        "enabled": true,
+        "defaultTargetFramework": "net6.0",
+        "enableScriptNuGetReferences": true
+    },
+    "fileOptions": {
+        "systemExcludeSearchPatterns": [
+            "**/node_modules/**/*",
+            "**/bin/**/*",
+            "**/obj/**/*",
+            "**/Library/**/*",
+            "**/Temp/**/*",
+            "**/Logs/**/*",
+            "**/.git/**/*"
+        ]
+    }
+}
